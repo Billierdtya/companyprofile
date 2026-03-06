@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WarungRumpin – Sajian Alam, Rasa Istimewa</title>
+  <meta name="description" content="WarungRumpin – Restoran masakan nusantara dengan konsep alam segar di Rumpin, Bogor." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">🌿</div>
+      <span class="brand-text">Warung<span>Rumpin</span></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="kontak.html" class="btn-pesan">📞 Pesan Sekarang</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Beranda</a>
+    <a href="menu.html">🍽️ Menu</a>
+    <a href="tentang.html">ℹ️ Tentang Kami</a>
+    <a href="kontak.html">📞 Kontak</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🌿 Masakan Nusantara Autentik</div>
+      <h1>Nikmati <em>Cita Rasa Alam</em> yang Tak Terlupakan</h1>
+      <p>WarungRumpin menyajikan masakan tradisional Sunda dan Nusantara dengan bahan-bahan segar pilihan, dimasak dengan penuh cinta di tengah suasana alam Rumpin yang asri.</p>
+      <div class="hero-buttons">
+        <a href="menu.html" class="btn btn-primary">🍽️ Lihat Menu Lengkap</a>
+        <a href="tentang.html" class="btn btn-outline">Tentang Kami →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <div class="stats-bar">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">30+</span>
+        <span class="stat-label">Pilihan Menu</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">10+</span>
+        <span class="stat-label">Tahun Berdiri</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Pelanggan Setia</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">4.9⭐</span>
+        <span class="stat-label">Rating Google</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== KEUNGGULAN ===== -->
+  <section class="features-section">
+    <div class="text-center">
+      <span class="section-tag">Mengapa Kami?</span>
+      <h2 class="section-title">Keunggulan WarungRumpin</h2>
+      <p class="section-sub">Kami berkomitmen memberikan pengalaman makan yang tidak hanya memuaskan selera, tapi juga menyehatkan jiwa.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon">🌱</div>
+        <h3>Bahan Segar Lokal</h3>
+        <p>Semua bahan kami ambil langsung dari petani lokal Rumpin dan sekitarnya setiap pagi.</p>
+      </div>
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon">👨‍🍳</div>
+        <h3>Chef Berpengalaman</h3>
+        <p>Dimasak oleh juru masak berpengalaman yang menjaga keaslian resep turun-temurun.</p>
+      </div>
+      <div class="feature-card fade-up delay-3">
+        <div class="feature-icon">🏡</div>
+        <h3>Suasana Alam</h3>
+        <p>Nikmati makan di tengah suasana alam terbuka yang menyegarkan dan nyaman.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">💰</div>
+        <h3>Harga Terjangkau</h3>
+        <p>Kualitas restoran premium dengan harga yang ramah di kantong untuk semua kalangan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU PREVIEW ===== -->
+  <section class="menu-preview-section">
+    <div class="text-center">
+      <span class="section-tag">Pilihan Menu</span>
+      <h2 class="section-title">Menu Unggulan Kami</h2>
+      <p class="section-sub">Cicipi kelezatan terbaik dari dapur WarungRumpin. Semua dibuat segar setiap harinya.</p>
+    </div>
+    <div class="menu-preview-grid">
+
+      <div class="menu-card" onclick="bukaModal('Nasi Liwet Sunda','Rp 25.000','Nasi yang dimasak dengan santan dan rempah pilihan, disajikan dengan lauk-pauk khas Sunda seperti ayam goreng, tahu, tempe, dan lalapan segar. Aromanya wangi dan rasanya gurih lembut memanjakan lidah.','🍚','Bestseller')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=75" alt="Nasi Liwet" loading="lazy" />
+          <span class="menu-badge">Bestseller</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Nasi Liwet Sunda</h3>
+          <div class="harga">Rp 25.000</div>
+          <p class="desc-preview">Nasi santan gurih dengan lauk khas Sunda dan lalapan segar.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" onclick="bukaModal('Ayam Bakar Bumbu Rujak','Rp 30.000','Ayam kampung segar dimarinasi dengan bumbu rujak yang kaya rempah – cabai, kemiri, lengkuas, dan jahe – lalu dibakar di atas arang kayu hingga matang sempurna. Menghasilkan cita rasa pedas-manis yang unik dengan aroma bakar yang menggoda.','🍗','Pedas')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=75" alt="Ayam Bakar" loading="lazy" />
+          <span class="menu-badge">Pedas</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Ayam Bakar Bumbu Rujak</h3>
+          <div class="harga">Rp 30.000</div>
+          <p class="desc-preview">Ayam kampung bakar bumbu rujak pedas-manis yang menggoda.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" onclick="bukaModal('Sop Iga Sapi','Rp 45.000','Iga sapi pilihan direbus perlahan selama berjam-jam hingga empuk sempurna, disajikan dalam kuah bening yang kaya rasa dengan kentang, wortel, dan tomat. Hangat, lezat, dan menyehatkan.','🥩','Favorit')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=75" alt="Sop Iga" loading="lazy" />
+          <span class="menu-badge">Favorit</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Sop Iga Sapi</h3>
+          <div class="harga">Rp 45.000</div>
+          <p class="desc-preview">Iga empuk dalam kuah bening yang kaya rasa dan bergizi.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" onclick="bukaModal('Es Kelapa Muda','Rp 12.000','Kelapa muda segar langsung dari kebun, disajikan dingin dengan air kelapa alami yang manis dan segar. Pilihan minuman paling menyegarkan di siang hari yang terik.','🥥','Segar')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=75" alt="Es Kelapa Muda" loading="lazy" />
+          <span class="menu-badge">Segar</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Es Kelapa Muda</h3>
+          <div class="harga">Rp 12.000</div>
+          <p class="desc-preview">Kelapa muda segar langsung dari kebun, alami dan menyegarkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center">
+      <a href="menu.html" class="btn btn-hijau">🍽️ Lihat Semua 30 Menu</a>
+    </div>
+  </section>
+
+  <!-- ===== TENTANG PREVIEW ===== -->
+  <section class="tentang-section">
+    <div class="tentang-grid">
+      <div class="tentang-img-wrap">
+        <div class="tentang-img-main">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Suasana WarungRumpin" loading="lazy" />
+        </div>
+        <div class="tentang-img-badge">
+          <span class="num">2013</span>
+          <span class="lbl">Berdiri Sejak</span>
+        </div>
+      </div>
+      <div class="tentang-content">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-title">Warung Penuh Cinta dari Rumpin</h2>
+        <p class="section-sub">WarungRumpin lahir dari kecintaan mendalam terhadap kuliner tradisional Sunda. Dengan resep warisan turun-temurun dan bahan-bahan segar lokal, kami hadir untuk melestarikan kekayaan cita rasa Nusantara.</p>
+        <ul class="tentang-list">
+          <li>Lebih dari 10 tahun melayani pelanggan dengan sepenuh hati</li>
+          <li>Menggunakan bahan-bahan alami tanpa MSG berlebihan</li>
+          <li>Suasana makan yang asri dan nyaman bersama keluarga</li>
+          <li>Menu lengkap untuk sarapan, makan siang, hingga makan malam</li>
+        </ul>
+        <a href="tentang.html" class="btn btn-hijau">Kenali Kami Lebih Dekat →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL ===== -->
+  <section class="testimonial-section">
+    <div class="text-center">
+      <span class="section-tag">Ulasan Pelanggan</span>
+      <h2 class="section-title">Apa Kata Mereka?</h2>
+      <p class="section-sub">Kepuasan pelanggan adalah motivasi terbesar kami untuk terus berinovasi.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Nasi liwetnya juara! Rasanya mirip masakan nenek saya. Suasananya juga bikin betah, adem dan nyaman banget buat makan siang bareng keluarga."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩</div>
+          <div><div class="testi-name">Siti Rahayu</div><div class="testi-loc">Bogor, Jawa Barat</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Ayam bakar bumbu rujak di sini beda dari yang lain. Bumbunya meresap sampai ke dalam, dagingnya empuk. Wajib coba kalau ke Rumpin!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👨</div>
+          <div><div class="testi-name">Budi Santoso</div><div class="testi-loc">Tangerang, Banten</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Harga terjangkau, porsi besar, rasa luar biasa! Sop iga sapinya bikin nagih. Sudah jadi langganan tetap keluarga kami setiap weekend."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩</div>
+          <div><div class="testi-name">Dewi Kusuma</div><div class="testi-loc">Jakarta Selatan</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-text" style="font-family:'Playfair Display',serif;color:#fff;">🌿 Warung<span style="color:var(--hijau-cerah)">Rumpin</span></span>
+        <p class="footer-desc">Menyajikan kelezatan masakan tradisional Sunda dan Nusantara dengan bahan segar pilihan di jantung alam Rumpin, Bogor.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="Instagram">📷</a>
+          <a href="#" class="social-btn" title="Facebook">📘</a>
+          <a href="#" class="social-btn" title="WhatsApp">💬</a>
+          <a href="#" class="social-btn" title="TikTok">🎵</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menu Favorit</h4>
+        <ul>
+          <li><a href="menu.html">Nasi Liwet Sunda</a></li>
+          <li><a href="menu.html">Ayam Bakar Rujak</a></li>
+          <li><a href="menu.html">Sop Iga Sapi</a></li>
+          <li><a href="menu.html">Ikan Bakar Bumbu</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Jam Buka</h4>
+        <ul>
+          <li><a href="#">Senin – Jumat</a></li>
+          <li><a href="#">07.00 – 21.00 WIB</a></li>
+          <li><a href="#">Sabtu – Minggu</a></li>
+          <li><a href="#">07.00 – 22.00 WIB</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 WarungRumpin. Hak Cipta Dilindungi.</span>
+      <span>Dibuat dengan ❤️ untuk <a href="#">kuliner Nusantara</a></span>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" onclick="tutupModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="tutupModal()">✕</button>
+      <div class="modal-img" id="modalImg">
+        <img id="modalImgEl" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <h2 id="modalNama">–</h2>
+        <div class="modal-harga" id="modalHarga">–</div>
+        <p class="modal-desc" id="modalDesc">–</p>
+        <div class="modal-tags">
+          <span class="modal-tag">🌿 Bahan Segar</span>
+          <span class="modal-tag">🍽️ Porsi Lengkap</span>
+          <span class="modal-tag" id="modalBadgeTag">–</span>
+        </div>
+        <a href="kontak.html" class="btn btn-hijau" style="width:100%;justify-content:center;">Pesan Sekarang →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

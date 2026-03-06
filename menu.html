@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – WarungRumpin</title>
+  <meta name="description" content="Daftar menu lengkap WarungRumpin – 20 makanan dan 10 minuman pilihan." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">🌿</div>
+      <span class="brand-text">Warung<span>Rumpin</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="kontak.html" class="btn-pesan">📞 Pesan Sekarang</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Beranda</a>
+    <a href="menu.html">🍽️ Menu</a>
+    <a href="tentang.html">ℹ️ Tentang Kami</a>
+    <a href="kontak.html">📞 Kontak</a>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="breadcrumb">
+      <a href="index.html">Beranda</a> › Menu
+    </div>
+    <h1>🍽️ Menu Lengkap Kami</h1>
+    <p>30 pilihan lezat – 20 makanan & 10 minuman, dimasak dengan cinta setiap hari</p>
+  </div>
+
+  <!-- MENU SECTION -->
+  <section class="menu-page" style="padding-top: 50px;">
+
+    <!-- TABS -->
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="filterMenu('semua', this)">🍽️ Semua Menu</button>
+      <button class="tab-btn" onclick="filterMenu('makanan', this)">🥘 Makanan</button>
+      <button class="tab-btn" onclick="filterMenu('minuman', this)">🥤 Minuman</button>
+    </div>
+
+    <!-- GRID MENU -->
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- ======== MAKANAN (20 item) ======== -->
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Nasi Liwet Sunda',
+          'Rp 25.000',
+          'Nasi yang dimasak dengan santan kelapa segar dan rempah pilihan seperti serai, daun salam, dan bawang merah. Disajikan lengkap dengan ayam goreng, tahu-tempe, lalapan segar, dan sambal terasi. Aromanya wangi menggoda dan rasanya gurih lembut, terasa seperti masakan rumahan yang autentik.',
+          'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=500&q=80',
+          'Bestseller')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=75" alt="Nasi Liwet Sunda" loading="lazy" />
+          <span class="menu-badge">Bestseller</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Nasi Liwet Sunda</h3>
+          <div class="harga">Rp 25.000</div>
+          <p class="desc-preview">Nasi santan gurih dengan lauk khas Sunda dan lalapan segar.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Ayam Bakar Bumbu Rujak',
+          'Rp 30.000',
+          'Ayam kampung segar dimarinasi dengan bumbu rujak yang kaya rempah – cabai merah, kemiri, lengkuas, jahe, dan kecap manis – lalu dibakar di atas arang kayu hingga matang sempurna. Menghasilkan cita rasa pedas-manis yang unik dengan aroma bakar yang menggugah selera.',
+          'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500&q=80',
+          'Pedas')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=75" alt="Ayam Bakar" loading="lazy" />
+          <span class="menu-badge">Pedas</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Ayam Bakar Bumbu Rujak</h3>
+          <div class="harga">Rp 30.000</div>
+          <p class="desc-preview">Ayam kampung bakar bumbu rujak pedas-manis yang menggoda.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Sop Iga Sapi',
+          'Rp 45.000',
+          'Iga sapi pilihan yang segar direbus perlahan selama 3-4 jam menggunakan rempah rahasia hingga dagingnya empuk dan mudah lepas dari tulang. Kuahnya bening namun kaya rasa dengan kentang, wortel, tomat, dan daun bawang. Hangat, lezat, dan menyehatkan untuk semua usia.',
+          'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=80',
+          'Favorit')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&q=75" alt="Sop Iga" loading="lazy" />
+          <span class="menu-badge">Favorit</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Sop Iga Sapi</h3>
+          <div class="harga">Rp 45.000</div>
+          <p class="desc-preview">Iga empuk dalam kuah bening yang kaya rasa dan bergizi.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Ikan Bakar Bumbu Kecombrang',
+          'Rp 35.000',
+          'Ikan mas segar pilihan dari kolam lokal, dibumbui dengan kecombrang (honje), cabai, bawang, dan rempah khas Sunda. Dibakar hingga kulitnya garing dengan bagian dalam yang juicy dan lembut. Disajikan dengan sambal matah dan lalapan timun-kemangi.',
+          'https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=500&q=80',
+          'Spesial')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=400&q=75" alt="Ikan Bakar" loading="lazy" />
+          <span class="menu-badge">Spesial</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Ikan Bakar Bumbu Kecombrang</h3>
+          <div class="harga">Rp 35.000</div>
+          <p class="desc-preview">Ikan segar bakar dengan bumbu kecombrang khas Sunda yang aromatik.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Nasi Goreng Kampung',
+          'Rp 22.000',
+          'Nasi goreng autentik dengan bumbu bawang merah, bawang putih, terasi, dan cabai rawit. Ditumis dengan api besar menggunakan wajan besi tua yang memberikan cita rasa smoky yang khas. Disajikan dengan telur mata sapi, kerupuk, dan acar timun.',
+          'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80',
+          'Klasik')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=75" alt="Nasi Goreng" loading="lazy" />
+          <span class="menu-badge">Klasik</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Nasi Goreng Kampung</h3>
+          <div class="harga">Rp 22.000</div>
+          <p class="desc-preview">Nasi goreng autentik bumbu kampung dengan aroma smoky yang khas.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Pepes Ikan Mas',
+          'Rp 20.000',
+          'Ikan mas segar yang dibumbui kunyit, cabai, tomat, dan kemangi, dibungkus daun pisang lalu dikukus dan dibakar. Teknik memasak tradisional ini menghasilkan ikan yang lembut, juicy, dan penuh bumbu yang meresap sempurna hingga ke dalam daging.',
+          'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80',
+          'Tradisional')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=75" alt="Pepes Ikan" loading="lazy" />
+          <span class="menu-badge">Tradisional</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Pepes Ikan Mas</h3>
+          <div class="harga">Rp 20.000</div>
+          <p class="desc-preview">Ikan mas kukus bakar dalam balutan daun pisang yang harum.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Sayur Asem Segar',
+          'Rp 15.000',
+          'Sayuran segar campuran – jagung muda, kacang panjang, melinjo, labu siam, dan kangkung – dimasak dalam kuah asam segar dari asam jawa dan belimbing wuluh. Rasanya segar, asam ringan, dan menyehatkan. Cocok disantap dengan nasi hangat dan sambal.',
+          'https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80',
+          'Sehat')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=75" alt="Sayur Asem" loading="lazy" />
+          <span class="menu-badge">Sehat</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Sayur Asem Segar</h3>
+          <div class="harga">Rp 15.000</div>
+          <p class="desc-preview">Kuah asam segar dengan aneka sayuran kampung pilihan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Rendang Daging Sapi',
+          'Rp 40.000',
+          'Daging sapi pilihan dimasak lambat selama berjam-jam dalam santan kental bersama 40+ jenis rempah khas Minang – cabai merah, serai, lengkuas, kunyit, dan daun jeruk. Hasilnya daging yang sangat empuk, hitam kecoklatan, dengan cita rasa yang kompleks, kaya, dan menggugah selera.',
+          'https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&q=80',
+          'Premium')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=75" alt="Rendang" loading="lazy" />
+          <span class="menu-badge">Premium</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Rendang Daging Sapi</h3>
+          <div class="harga">Rp 40.000</div>
+          <p class="desc-preview">Daging empuk masak lambat dalam rempah lengkap yang kaya rasa.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Mie Goreng Jawa',
+          'Rp 20.000',
+          'Mie telur kenyal yang digoreng dengan bumbu kecap manis, bawang goreng, cabai, dan sayuran segar. Disajikan dengan taburan bawang goreng renyah, telur orak-arik, dan irisan tomat. Rasanya gurih-manis dengan tekstur mie yang pas dan aroma kecap yang menggugah.',
+          'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500&q=80',
+          'Favorit')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&q=75" alt="Mie Goreng" loading="lazy" />
+          <span class="menu-badge">Favorit</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Mie Goreng Jawa</h3>
+          <div class="harga">Rp 20.000</div>
+          <p class="desc-preview">Mie kenyal goreng bumbu kecap dengan telur dan sayuran segar.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Gado-Gado Betawi',
+          'Rp 18.000',
+          'Sayuran rebus segar – kentang, kacang panjang, tauge, bayam, dan kangkung – ditambah tahu-tempe goreng dan lontong, disiram saus kacang kental yang dibuat dari kacang tanah pilihan yang disangrai dan dihaluskan. Taburan kerupuk emping dan bawang goreng menyempurnakan kelezatannya.',
+          'https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=80',
+          'Vegetarian')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=75" alt="Gado-Gado" loading="lazy" />
+          <span class="menu-badge">Vegetarian</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Gado-Gado Betawi</h3>
+          <div class="harga">Rp 18.000</div>
+          <p class="desc-preview">Sayuran segar dengan saus kacang kental dan kerupuk emping.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Sate Kambing Muda',
+          'Rp 38.000',
+          'Daging kambing muda pilihan yang lembut, dipotong dadu dan ditusuk pada bambu, dibakar di atas bara arang dengan olesan kecap bumbu spesial. Disajikan dengan saus kacang, kecap bawang iris, dan acar. Tidak bau prengus karena menggunakan kambing muda berkualitas.',
+          'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80',
+          'Spesial')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=400&q=75" alt="Sate Kambing" loading="lazy" />
+          <span class="menu-badge">Spesial</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Sate Kambing Muda</h3>
+          <div class="harga">Rp 38.000</div>
+          <p class="desc-preview">Kambing muda empuk, tidak prengus, dengan bumbu kecap spesial.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Tumis Kangkung Terasi',
+          'Rp 12.000',
+          'Kangkung segar dari kebun yang ditumis dengan bumbu bawang merah, bawang putih, cabai rawit, dan terasi udang pilihan. Dimasak dengan api besar hingga kangkung layu namun masih renyah dan berwarna hijau segar. Sederhana namun kaya rasa dan sangat lezat.',
+          'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&q=80',
+          'Sederhana')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=75" alt="Tumis Kangkung" loading="lazy" />
+          <span class="menu-badge">Sederhana</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Tumis Kangkung Terasi</h3>
+          <div class="harga">Rp 12.000</div>
+          <p class="desc-preview">Kangkung segar tumis terasi, sederhana namun penuh cita rasa.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Bakso Urat Kuah Kaldu',
+          'Rp 25.000',
+          'Bakso sapi berurat kenyal buatan sendiri dalam kuah kaldu tulang yang bening, gurih, dan kaya rasa. Disajikan dengan mie kuning, bihun, tahu, dan taburan bawang goreng. Ukurannya jumbo dan mengenyangkan. Tanpa bahan pengawet, dibuat segar setiap pagi.',
+          'https://images.unsplash.com/photo-1551782450-17144efb9c50?w=500&q=80',
+          'Jumbo')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?w=400&q=75" alt="Bakso Urat" loading="lazy" />
+          <span class="menu-badge">Jumbo</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Bakso Urat Kuah Kaldu</h3>
+          <div class="harga">Rp 25.000</div>
+          <p class="desc-preview">Bakso urat jumbo dalam kuah kaldu tulang yang bening dan gurih.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Gulai Ayam Kampung',
+          'Rp 32.000',
+          'Ayam kampung asli dimasak dalam kuah gulai kuning yang kental dari santan, kunyit, ketumbar, jintan, dan rempah pilihan. Dagingnya empuk dan menyerap bumbu sempurna. Kuahnya kaya dan creamy dengan aroma rempah yang mengundang selera. Cocok dimakan dengan nasi hangat.',
+          'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80',
+          'Gurih')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=75" alt="Gulai Ayam" loading="lazy" />
+          <span class="menu-badge">Gurih</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Gulai Ayam Kampung</h3>
+          <div class="harga">Rp 32.000</div>
+          <p class="desc-preview">Ayam kampung empuk dalam kuah gulai kuning yang kaya rempah.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Tahu Tempe Bacem',
+          'Rp 10.000',
+          'Tahu dan tempe direbus dalam larutan kecap manis, gula jawa, bawang, ketumbar, dan rempah hingga bumbu meresap sempurna. Kemudian digoreng hingga karamel dan sedikit crispy di luar namun tetap lembut di dalam. Manis-gurih dan sangat cocok sebagai lauk pelengkap.',
+          'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80',
+          'Manis')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&q=75" alt="Tahu Tempe Bacem" loading="lazy" />
+          <span class="menu-badge">Manis</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Tahu Tempe Bacem</h3>
+          <div class="harga">Rp 10.000</div>
+          <p class="desc-preview">Tahu tempe manis-gurih bumbu bacem khas Jawa yang karamel.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Sup Ayam Jahe',
+          'Rp 28.000',
+          'Ayam kampung dalam kuah bening yang hangat dengan dominan rasa jahe segar yang menghangatkan tubuh. Dilengkapi dengan kentang, wortel, daun bawang, dan seledri. Jahe dipilih yang berumur cukup untuk menghasilkan kehangatan yang sempurna. Sangat cocok di hari hujan.',
+          'https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=500&q=80',
+          'Hangat')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=400&q=75" alt="Sup Ayam Jahe" loading="lazy" />
+          <span class="menu-badge">Hangat</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Sup Ayam Jahe</h3>
+          <div class="harga">Rp 28.000</div>
+          <p class="desc-preview">Sup hangat ayam kampung dengan dominan jahe yang menyehatkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Nasi Uduk Komplit',
+          'Rp 27.000',
+          'Nasi yang dimasak dengan santan, daun pandan, serai, dan daun salam hingga beraroma wangi dan bertekstur pulen. Disajikan komplit dengan ayam goreng, empal, tempe orek, telur balado, dan sambal kacang. Sarapan atau makan siang paling lengkap dan mengenyangkan.',
+          'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&q=80',
+          'Komplit')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&q=75" alt="Nasi Uduk" loading="lazy" />
+          <span class="menu-badge">Komplit</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Nasi Uduk Komplit</h3>
+          <div class="harga">Rp 27.000</div>
+          <p class="desc-preview">Nasi wangi santan pandan dengan lauk komplit yang mengenyangkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Semur Jengkol Muda',
+          'Rp 18.000',
+          'Jengkol muda pilihan dimasak dalam bumbu semur yang kaya – kecap manis, bawang, cengkeh, pala, dan kayu manis – hingga empuk dan bumbu meresap dalam. Jengkol muda tidak terlalu keras dan aromanya lebih mild. Cita rasanya kuat, gurih-manis dengan aroma rempah yang kompleks.',
+          'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80',
+          'Otentik')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=75" alt="Semur Jengkol" loading="lazy" />
+          <span class="menu-badge">Otentik</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Semur Jengkol Muda</h3>
+          <div class="harga">Rp 18.000</div>
+          <p class="desc-preview">Jengkol muda empuk dalam bumbu semur rempah yang kaya rasa.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Pindang Ikan Patin',
+          'Rp 30.000',
+          'Ikan patin segar dimasak dalam kuah pindang yang asam-segar dari belimbing wuluh, tomat, dan asam jawa, berpadu dengan cabai, serai, dan kunyit yang memberikan warna kuning cantik. Ikan patin yang lembut menyerap kuah asam yang menyegarkan dan menggugah selera.',
+          'https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=500&q=80',
+          'Segar')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=400&q=75" alt="Pindang Patin" loading="lazy" />
+          <span class="menu-badge">Segar</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Pindang Ikan Patin</h3>
+          <div class="harga">Rp 30.000</div>
+          <p class="desc-preview">Ikan patin segar dalam kuah pindang asam yang menyegarkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="makanan"
+        onclick="bukaModal(
+          'Lalapan Segar + Sambal',
+          'Rp 8.000',
+          'Aneka lalapan segar dari kebun sendiri: timun, kemangi, selada, kol, tomat, dan daun singkong rebus. Disajikan dengan dua pilihan sambal: sambal terasi bakar pedas dan sambal hijau cabai segar. Cocok sebagai pelengkap berbagai hidangan atau dimakan langsung dengan nasi putih panas.',
+          'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80',
+          'Segar')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=75" alt="Lalapan Segar" loading="lazy" />
+          <span class="menu-badge">Segar</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Lalapan Segar + Sambal</h3>
+          <div class="harga">Rp 8.000</div>
+          <p class="desc-preview">Aneka lalapan kebun segar dengan sambal terasi dan sambal hijau.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <!-- ======== MINUMAN (10 item) ======== -->
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Es Kelapa Muda',
+          'Rp 12.000',
+          'Kelapa muda segar langsung dari pohon kelapa di sekitar Rumpin. Air kelapa alami yang manis dan sedikit gurih disajikan dingin dengan es batu, bersama potongan daging kelapa muda yang lembut. Minuman paling alami dan menyegarkan untuk hari yang panas.',
+          'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&q=80',
+          'Segar')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=75" alt="Es Kelapa Muda" loading="lazy" />
+          <span class="menu-badge">Segar</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Es Kelapa Muda</h3>
+          <div class="harga">Rp 12.000</div>
+          <p class="desc-preview">Air kelapa muda alami langsung dari pohon, segar dan menyehatkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Jus Alpukat Susu',
+          'Rp 15.000',
+          'Alpukat Mentega pilihan yang lembut dan creamy di-blend dengan susu segar, sedikit gula aren, dan es batu hingga menghasilkan minuman kental berwarna hijau yang sangat menyegarkan. Kaya lemak sehat, vitamin, dan nutrisi. Bisa ditambah coklat bubuk atau madu sesuai selera.',
+          'https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500&q=80',
+          'Sehat')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&q=75" alt="Jus Alpukat" loading="lazy" />
+          <span class="menu-badge">Sehat</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Jus Alpukat Susu</h3>
+          <div class="harga">Rp 15.000</div>
+          <p class="desc-preview">Alpukat mentega creamy di-blend susu segar, kaya nutrisi.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Teh Tarik Susu',
+          'Rp 10.000',
+          'Teh hitam pekat yang diseduh kuat, dicampur susu kental manis, lalu ditarik berulang kali antara dua gelas dari ketinggian untuk menciptakan busa lembut dan tekstur creamy yang khas. Tersedia panas dan dingin. Rasanya manis-pahit yang seimbang dengan aroma teh yang kuat.',
+          'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80',
+          'Klasik')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=75" alt="Teh Tarik" loading="lazy" />
+          <span class="menu-badge">Klasik</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Teh Tarik Susu</h3>
+          <div class="harga">Rp 10.000</div>
+          <p class="desc-preview">Teh hitam kuat ditarik dengan susu, berbusa lembut dan creamy.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Wedang Jahe Rempah',
+          'Rp 8.000',
+          'Jahe segar bakar yang dihaluskan direbus bersama serai, kayu manis, cengkeh, kapulaga, dan gula aren asli. Menghasilkan minuman hangat berwarna coklat keemasan yang sangat menghangatkan tubuh dari dalam. Cocok diminum saat cuaca dingin atau sebagai minuman kesehatan sehari-hari.',
+          'https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=500&q=80',
+          'Hangat')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=400&q=75" alt="Wedang Jahe" loading="lazy" />
+          <span class="menu-badge">Hangat</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Wedang Jahe Rempah</h3>
+          <div class="harga">Rp 8.000</div>
+          <p class="desc-preview">Jahe bakar dan rempah pilihan dalam kuah hangat gula aren.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Es Cincau Hijau',
+          'Rp 8.000',
+          'Cincau hijau segar yang dibuat dari daun cincau pilihan yang diperas dan dibekukan alami tanpa bahan kimia tambahan. Dipotong dadu, disajikan dengan santan segar, gula aren cair, dan es batu. Rasanya segar, manis alami, dan cincaunya kenyal halus dengan warna hijau alami yang cantik.',
+          'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80',
+          'Alami')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=75" alt="Es Cincau" loading="lazy" />
+          <span class="menu-badge">Alami</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Es Cincau Hijau</h3>
+          <div class="harga">Rp 8.000</div>
+          <p class="desc-preview">Cincau hijau alami dengan santan segar dan gula aren cair.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Jus Jeruk Peras Segar',
+          'Rp 12.000',
+          'Jeruk manis lokal diperas segar di tempat, tanpa campuran apapun, murni 100% perasan jeruk asli. Setiap gelas menggunakan 6-8 buah jeruk pilihan yang manis. Rasanya segar alami, asam manis seimbang, dan penuh vitamin C. Pilihan sehat untuk teman makan siang Anda.',
+          'https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=500&q=80',
+          'Vitamin C')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=400&q=75" alt="Jus Jeruk" loading="lazy" />
+          <span class="menu-badge">Vitamin C</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Jus Jeruk Peras Segar</h3>
+          <div class="harga">Rp 12.000</div>
+          <p class="desc-preview">Perasan jeruk manis lokal 100% segar tanpa tambahan apapun.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Es Dawet Ayu',
+          'Rp 10.000',
+          'Cendol hijau pandan yang dibuat dari tepung beras pilihan dengan pewarna alami daun pandan, disajikan dalam santan segar yang gurih, gula aren cair yang manis, dan es batu serut. Perpaduan santan-gula aren menciptakan harmoni rasa manis gurih yang memanjakan dan sangat melegakan dahaga.',
+          'https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=500&q=80',
+          'Tradisional')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400&q=75" alt="Es Dawet" loading="lazy" />
+          <span class="menu-badge">Tradisional</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Es Dawet Ayu</h3>
+          <div class="harga">Rp 10.000</div>
+          <p class="desc-preview">Cendol pandan segar dengan santan gurih dan gula aren manis.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Kopi Hitam Lokal',
+          'Rp 8.000',
+          'Biji kopi robusta pilihan dari petani lokal Bogor yang disangrai sendiri hingga level medium-dark, digiling kasar, dan diseduh dengan metode tubruk tradisional. Hasilnya kopi hitam pekat dengan body yang tebal, aroma coklat-earthy yang kuat, dan aftertaste yang panjang. Murni tanpa campuran.',
+          'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80',
+          'Lokal')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=75" alt="Kopi Hitam" loading="lazy" />
+          <span class="menu-badge">Lokal</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Kopi Hitam Lokal</h3>
+          <div class="harga">Rp 8.000</div>
+          <p class="desc-preview">Robusta Bogor sangrai sendiri, diseduh tubruk, pekat dan aromatik.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Es Teh Manis Pandan',
+          'Rp 6.000',
+          'Teh hitam berkualitas yang diseduh bersama daun pandan segar sehingga menghasilkan teh berwarna hitam kecoklatan dengan aroma pandan yang harum alami. Ditambah gula pasir yang cukup dan es batu yang banyak. Minuman paling klasik dan terjangkau untuk menemani makan siang Anda.',
+          'https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=500&q=80',
+          'Murah')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=400&q=75" alt="Es Teh" loading="lazy" />
+          <span class="menu-badge">Murah</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Es Teh Manis Pandan</h3>
+          <div class="harga">Rp 6.000</div>
+          <p class="desc-preview">Teh manis beraroma pandan alami, klasik dan menyegarkan.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+      <div class="menu-card" data-kat="minuman"
+        onclick="bukaModal(
+          'Bandrek Susu Jahe',
+          'Rp 12.000',
+          'Minuman tradisional Sunda istimewa: jahe merah segar diparut dan diperas, dicampur dengan santan kelapa segar, gula aren asli, kayu manis, cengkeh, dan sedikit merica. Disajikan hangat dan menghasilkan sensasi hangat yang menjalar dari tenggorokan hingga seluruh tubuh. Sangat khas dan menyehatkan.',
+          'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80',
+          'Tradisional')">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&q=75" alt="Bandrek" loading="lazy" />
+          <span class="menu-badge">Tradisional</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Bandrek Susu Jahe</h3>
+          <div class="harga">Rp 12.000</div>
+          <p class="desc-preview">Minuman Sunda hangat – jahe merah, santan, rempah dan gula aren.</p>
+          <button class="btn-detail">Lihat Detail →</button>
+        </div>
+      </div>
+
+    </div><!-- end menu-grid -->
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-text" style="font-family:'Playfair Display',serif;color:#fff;">🌿 Warung<span style="color:var(--hijau-cerah)">Rumpin</span></span>
+        <p class="footer-desc">Menyajikan kelezatan masakan tradisional Sunda dan Nusantara dengan bahan segar pilihan di jantung alam Rumpin, Bogor.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📷</a>
+          <a href="#" class="social-btn">📘</a>
+          <a href="#" class="social-btn">💬</a>
+          <a href="#" class="social-btn">🎵</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kategori Menu</h4>
+        <ul>
+          <li><a href="#">Makanan Berat</a></li>
+          <li><a href="#">Lauk Pauk</a></li>
+          <li><a href="#">Sayuran</a></li>
+          <li><a href="#">Minuman Segar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Jam Buka</h4>
+        <ul>
+          <li><a href="#">Senin – Jumat</a></li>
+          <li><a href="#">07.00 – 21.00 WIB</a></li>
+          <li><a href="#">Sabtu – Minggu</a></li>
+          <li><a href="#">07.00 – 22.00 WIB</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 WarungRumpin. Hak Cipta Dilindungi.</span>
+      <span>Dibuat dengan ❤️ untuk <a href="#">kuliner Nusantara</a></span>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="tutupModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="tutupModal()">✕</button>
+      <div class="modal-img">
+        <img id="modalImgEl" src="" alt="" style="width:100%;height:220px;object-fit:cover;" />
+      </div>
+      <div class="modal-content">
+        <h2 id="modalNama">–</h2>
+        <div class="modal-harga" id="modalHarga">–</div>
+        <p class="modal-desc" id="modalDesc">–</p>
+        <div class="modal-tags">
+          <span class="modal-tag">🌿 Bahan Segar</span>
+          <span class="modal-tag">🍽️ Dibuat Harian</span>
+          <span class="modal-tag" id="modalBadgeTag">–</span>
+        </div>
+        <a href="kontak.html" class="btn btn-hijau" style="width:100%;justify-content:center;margin-top:4px;">Pesan Sekarang →</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
